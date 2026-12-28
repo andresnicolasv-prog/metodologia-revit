@@ -1,0 +1,6 @@
+﻿id;muro;clase;codigo;x;y;ancho;alto;antepecho;partida;decision
+PU-1;ME-S;P;P1;5;0;0.9;2;0;3.1;D01
+PU-2;TA-1;P;P2;6;3;0.8;2;0;3.1;D01
+VT-1;ME-S;V;V1;2;0;1.5;1;1;3.2;D01
+VT-2;ME-N;V;V1;3;6;1.5;1;1;3.2;D01
+VT-3;ME-S;V;V1;8;0;1.5;1;1;3.2;D04

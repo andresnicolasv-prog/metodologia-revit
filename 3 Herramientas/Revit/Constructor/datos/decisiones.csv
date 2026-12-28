@@ -1,0 +1,6 @@
+﻿codigo;tema;decision;motivo;respaldo;estado;si llega otra respuesta;activa
+D01;Muros y tabiques;Se usan las capas de tipos.csv;Es un ejemplo;Ninguno;DECIDIDO;Cambiar tipos.csv;1
+D02;Fundaciones;Cimiento corrido de 0,40 x 0,60 m;Es un ejemplo;Ninguno: no es un calculo;SUPUESTO;Cambiar losas.csv y tipos.csv;1
+D03;Cubierta;Un agua con 10 % de pendiente;Es un ejemplo;Ninguno;POR CONFIRMAR;Cambiar cubiertas.csv;1
+D04;Ventana extra al sur;No se incluye;Muestra como se apaga una decision;Ninguno;POR CONFIRMAR;Poner activa en 1;0
+D05;Vereda;Se modela aunque no tiene partida;Muestra un trabajo sin partida;Ninguno;SUPUESTO;Asignarle una partida;1

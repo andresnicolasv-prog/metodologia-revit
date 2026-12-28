@@ -9,7 +9,8 @@ Pensado para obras en Chile: usa términos como EETT, itemizado, partida y manda
 1. Lee el [método](<1 Metodo/METODO.md>). Las secciones 1 a 6 y la 9 sirven aunque no uses IA.
 2. Copia la [ficha en blanco](<2 Fichas/FICHA EN BLANCO.md>) a la carpeta de tu obra y llénala.
 3. Revisa la [tabla de pérdidas](<1 Metodo/PERDIDAS.csv>) y ajústala a tu obra.
-4. Usa las [herramientas](<3 Herramientas/LEEME.md>) que necesites.
+4. Para modelar sin clics, prueba el [constructor de ejemplo](<3 Herramientas/Revit/Constructor/LEEME.md>). Arma en Revit un edificio pequeño e inventado.
+5. Usa las [herramientas](<3 Herramientas/LEEME.md>) que necesites.
 
 ## Las etapas
 
@@ -46,7 +47,7 @@ Lee la ficha y dime en 3 líneas en qué quedamos y qué sigue.
 
 - El método se ha usado en dos proyectos. Construir en Revit sin clics funcionó en el segundo, en un solo equipo y con Revit 2027.
 - Faltan por probar la entrega de la oferta y el seguimiento de obra. La lista completa está en la sección 10 del método.
-- El constructor completo no está incluido: aquí están la forma de trabajo y las herramientas de apoyo.
+- El constructor incluido es básico: fundaciones, radieres, muros, puertas, ventanas y cubiertas de un agua. No hace instalaciones ni estructura de techo. Su ejemplo se construyó bien en una prueba, en un solo equipo.
 - Los porcentajes de pérdida y los pesos de perfiles son referencias. Confírmalos con las EETT, el proveedor y tu experiencia.
 - En este método la pérdida va en la cantidad. Muchas bases piden cantidades netas: lee la sección 9 antes de presentar una oferta.
 - Revisa siempre los resultados. La responsabilidad técnica es de quien firma.

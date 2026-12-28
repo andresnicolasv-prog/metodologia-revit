@@ -1,0 +1,4 @@
+﻿clave;valor;unidad;de donde sale
+Z_SOBRECIMIENTO;-0.10;m;Ejemplo: cara superior de las fundaciones
+Z_EMPLANTILLADO;-0.70;m;Ejemplo: cara superior del emplantillado
+TOLERANCIA;5;%;Diferencia aceptada entre el ensayo y Revit

@@ -260,7 +260,7 @@ La madera tiene merma, no esponjamiento.
 
 ## 10. Límites: lo que todavía no está probado
 
-- El constructor usado trae nombres, niveles y partidas de su proyecto: en otro hay que adaptarlo.
+- El constructor usado en ese proyecto trae sus nombres, niveles y partidas. El de `3 Herramientas\Revit\Constructor` es una versión genérica y básica, probada solo con su edificio de ejemplo.
 - La construcción sin clics se probó en un solo equipo y con una sola versión de Revit.
 - El modelo no reemplaza un cálculo estructural, eléctrico ni sanitario.
 - No se revisaron todos los choques entre instalaciones y estructura.

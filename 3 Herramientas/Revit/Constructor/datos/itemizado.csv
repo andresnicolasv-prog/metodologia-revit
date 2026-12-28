@@ -1,0 +1,11 @@
+﻿partida;descripcion;unidad;cantidad;medida;perdida
+1.1;Emplantillado;m3;0.7;volumen_m3;hormigon_radier
+1.2;Hormigon de cimientos;m3;8;volumen_m3;hormigon_moldaje
+1.3;Radier;m2;70;area_m2;hormigon_radier
+2.1;Muros exteriores;m2;80;area_m2;tabique
+2.2;Tabiques interiores;m2;13;area_m2;tabique
+2.3;Cubierta;m2;80;area_m2;cubierta
+3.1;Puertas;un;2;un;ninguna
+3.2;Ventanas;un;2;un;ninguna
+4.1;Pintura interior;m2;VACIO;area_m2;pintura
+5.1;Aseo final;gl;GL;-;ninguna

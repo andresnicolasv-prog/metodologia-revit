@@ -1,0 +1,7 @@
+﻿tipo;capas
+MURO-EXT;Plancha exterior:10:T|Estructura:90:E|Yeso carton:15:T2
+TABIQUE;Yeso carton:15:T|Estructura:60:E|Yeso carton:15:T2
+CIMIENTO;Hormigon:600:E
+EMPLANTILLADO;Hormigon pobre:50:E
+RADIER;Hormigon:100:E
+CUBIERTA;Plancha de cubierta:20:T|Tablero:15:E

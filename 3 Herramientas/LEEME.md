@@ -7,6 +7,7 @@ Copia a la carpeta de tu obra lo que vayas a usar y adáptalo ahí. Son para Win
 | `Planos DWG\leer_dwg.ps1` | Extrae líneas, textos y cotas de un DWG sin tocar el original | AutoCAD |
 | `Planos DWG\Dib.cs` | Dibuja en imagen una zona de lo extraído, para revisarla | .NET Framework |
 | `Itemizado\llenar_itemizado.ps1` | Llena una copia del itemizado, aplica la pérdida, respalda y muestra qué celdas cambiaron | Excel |
+| `Revit\Constructor` | Construye un modelo completo desde tablas y calcula las cantidades. Trae un edificio inventado. Su ejemplo funcionó en una prueba | Revit 2027 y pyRevit |
 | `Revit\ejecutar_revit.ps1` | Ejecuta un script en una copia del modelo, sin clics. La orden que usa, `pyrevit run`, ya funcionó; **este archivo, tal cual, falta probarlo** | Revit y pyRevit |
 | `Revit\prueba_auto.py` | Script mínimo de ejemplo para la herramienta anterior | Revit y pyRevit |
 | `Revit\comun.py` | Funciones para crear piezas y leer recintos y vanos. Definir antes el origen y el prefijo. **Adaptado para publicar; no se ha vuelto a probar en Revit** | Revit y pyRevit |
@@ -16,7 +17,7 @@ Copia a la carpeta de tu obra lo que vayas a usar y adáptalo ahí. Son para Win
 - El motor de pyRevit usado es IronPython 2.7: sin f-strings.
 - `comun.py` usa el modelo abierto en pantalla y muestra ventanas. Para ejecutarlo sin clics hay que adaptarlo.
 - Los datos de la obra van en tablas, no dentro del script. Ver la sección 8 del método.
-- El constructor completo que usó el método todavía no está en este repositorio.
+- El constructor incluido es básico: sus límites están en su propio LEEME.
 
 ## Uso
 
