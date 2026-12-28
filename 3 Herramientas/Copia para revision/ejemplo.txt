@@ -1,0 +1,7 @@
+# Que se copia para revision. Edita las lineas segun tu obra.
+# carpeta=carpeta del proyecto|tipo de archivo|subcarpeta de destino    ("." es la carpeta principal)
+origen=C:\Obras\MI OBRA
+destino=C:\Nube\MI OBRA\PARA REVISION
+archivo=Modelo.rvt
+carpeta=.|*.dwg|Planos
+carpeta=Entregables|*.*|.

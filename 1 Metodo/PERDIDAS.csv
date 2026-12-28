@@ -1,0 +1,27 @@
+﻿clave;tipo;material;porcentaje;rango;respaldo;fuente
+hormigon_moldaje;merma;Hormigón contra moldaje;7;3 a 7;Publicado;Chilecubica
+hormigon_terreno;merma;Hormigón contra terreno;20;20 a 30;Publicado;Chilecubica
+hormigon_radier;merma;Radieres, emplantillados y pavimentos;10;10;Publicado;Chilecubica
+mortero;merma;Morteros y afinados;15;15;Publicado;Chilecubica
+fierro_8;merma;Fierro de 6 y 8 mm, sin contar traslapos;18;18 a 20;Publicado;Chilecubica
+fierro_10_mas;merma;Fierro de 10 a 22 mm, sin contar traslapos;12;10 a 15;Publicado;Chilecubica
+madera;merma;Madera y moldaje de madera;8;8 a 15;Publicado;Chilecubica y guía de precios
+ceramica;merma;Cerámica y porcelanato, colocación recta;8;8 mínimo;Supuesto;Valor de referencia: revisar las EETT de cada obra
+ceramica_diagonal;merma;Cerámica y porcelanato, diagonal o diseño especial;15;15;Supuesto;Valor de referencia: revisar las EETT de cada obra
+yeso_carton;merma;Planchas de yeso cartón y OSB;10;10 a 24;Publicado;Guía Sodimac y tesis U. de Chile. En OSB es un supuesto por similitud
+tabique;merma;Tabique completo pedido en m2;10;10;Publicado;Chilecubica
+pintura;merma;Pintura y pasta;10;10 a 15;Publicado;Guía de precios unitarios 2026
+perfil_metalico;merma;Metalcon, acero y tubulares;5;5;Supuesto;Promedio general de Chilecubica
+cubierta;merma;Planchas de cubierta y fachada, sin contar traslapos;5;5;Supuesto;Promedio general de Chilecubica
+aislacion;merma;Lana, poliestireno y membranas, sin contar traslapos;5;5;Supuesto;Promedio general de Chilecubica
+forros;merma;Forros, canales, guardapolvos y cornisas;5;5;Supuesto;Promedio general de Chilecubica
+canerias;merma;Cañerías y ductos;5;5;Supuesto;Promedio general de Chilecubica
+conductores;merma;Conductores eléctricos;5;5;Supuesto;Promedio general de Chilecubica
+esp_tierra;esponjamiento;Tierra común: de banco a camión;25;20 a 30;Publicado;Yepes UPV: factor 0,80
+esp_vegetal;esponjamiento;Tierra vegetal: de banco a camión;45;10 a 45;Publicado;Yepes UPV: factor 0,69. Otra fuente da 10: medir en obra
+esp_arcilla;esponjamiento;Arcilla: de banco a camión;23;20 a 25;Publicado;Yepes UPV: factor 0,81
+esp_grava;esponjamiento;Grava y arena: de banco a camión;12;12;Publicado;Yepes UPV: factor 0,89
+esp_escombro;esponjamiento;Escombros de demolición;60;40 a 80;Publicado;Organización de Obras: punto medio del rango
+relleno_granular;compactacion;Estabilizado, grava o arena: de compactado a comprado suelto;18;12 a 18;Calculado;1,12 suelto / 0,95 compactado
+relleno_tierra;compactacion;Tierra común: de compactado a comprado suelto;32;25 a 32;Calculado;1,25 suelto / 0,95 compactado
+ninguna;sin perdida;Unidades, globales, meses, superficies de faena y excavación en banco;0;0;Criterio;No es un material que se corte ni se esponje
