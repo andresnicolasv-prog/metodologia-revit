@@ -1,5 +1,5 @@
 # Ejecuta un script en una COPIA del modelo con "pyrevit run", sin clics.
-# ESTADO: falta probarlo en Revit.
+# ESTADO: "pyrevit run" ya funciono sin clics en un proyecto. Este archivo, tal cual, falta probarlo.
 # El script debe tener el texto @@CARPETA@@, abrir copia.rvt, guardar resultado.rvt
 # y terminar resultado.txt con FIN CORRECTO. No debe mostrar ventanas.
 param(
@@ -7,7 +7,7 @@ param(
  [Parameter(Mandatory=$true)][string]$Script,
  [Parameter(Mandatory=$true)][string]$Carpeta,
  [string]$Revit='2027',
- [double]$MemoriaMinimaGB=6,
+ [double]$MemoriaMinimaGB=4,
  [int]$Minutos=9,
  [switch]$SoloRevisar
 )

@@ -22,23 +22,23 @@ Lo que no se sepa se deja como **POR DEFINIR**: no se completa con datos de otra
 - ¿Para qué es el modelo? (cubicar, construir, seguimiento)
 
 ## 3. Archivos
-| Archivo | Qué contiene | Versión | Leído completo |
-|---|---|---|---|
-| Itemizado oficial | | | |
-| EETT generales | | | |
-| EETT de especialidades | | | |
-| Arquitectura | | | |
-| Estructura | | | |
-| Agua y alcantarillado | | | |
-| Electricidad y clima | | | |
-| Bases y contrato | | | |
-| Formato de preguntas | | | |
-| Cantidades del equipo | | | |
+| Archivo | Qué contiene | Fecha y versión | N° de pisos | Leído completo |
+|---|---|---|---|---|
+| Itemizado oficial | | | | |
+| EETT generales | | | | |
+| EETT de especialidades | | | | |
+| Arquitectura | | | | |
+| Estructura | | | | |
+| Agua y alcantarillado | | | | |
+| Electricidad y clima | | | | |
+| Bases y contrato | | | | |
+| Formato de preguntas | | | | |
+| Cantidades del equipo | | | | |
 
 ## 4. Datos del modelo
 - Archivo y versión de Revit:
 - Origen (coordenada del plano que es 0,0):
-- Niveles y alturas:
+- Niveles y alturas (incluye terreno y piso terminado):
 - Ejes:
 - Prefijo de todo lo creado:
 
@@ -49,17 +49,20 @@ Definirlos **antes de modelar**.
 |---|---|---|---|---|---|
 | | | | | | |
 
-## 6. Decisiones
+## 6. Decisiones y supuestos
 Resolver las preguntas de la sección 4 del método.
+Estado: Decidida, Supuesta o Por confirmar. Activa: 1 pone sus trabajos en el modelo, 0 los quita.
 
-| Fecha | Tema | Decisión | Motivo | Decidido por |
+| Código | Fecha | Tema | Decisión | Motivo | Respaldo | Estado | Quién decide o confirma | ¿Cambia el precio? | Si llega otra respuesta, cambiar | Activa |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D01 | | | | | | | | | | |
+
+## 7. Trabajos sin partida
+No se suman al itemizado.
+
+| Trabajo | Cantidad | Unidad | Decisión | Qué se hará |
 |---|---|---|---|---|
 | | | | | |
-
-## 7. Supuestos
-| Tema | Supuesto | ¿Cambia el precio? | Quién lo confirma |
-|---|---|---|---|
-| | | | |
 
 ## 8. Pérdidas de esta obra
 Partir de `1 Metodo\PERDIDAS.csv`. Aprobar una sola vez.
@@ -99,8 +102,6 @@ Partir de `1 Metodo\PERDIDAS.csv`. Aprobar una sola vez.
 | 7 Cierre | | |
 
 **Última versión aprobada del modelo:**
-
-**Forma de ejecutar en Revit que funcionó:**
 
 **Siguiente paso:**
 

@@ -6,7 +6,7 @@ Pensado para obras en Chile: usa términos como EETT, itemizado, partida y manda
 
 ## Por dónde empezar
 
-1. Lee el [método](<1 Metodo/METODO.md>). Las secciones 1 a 6 sirven aunque no uses IA.
+1. Lee el [método](<1 Metodo/METODO.md>). Las secciones 1 a 6 y la 9 sirven aunque no uses IA.
 2. Copia la [ficha en blanco](<2 Fichas/FICHA EN BLANCO.md>) a la carpeta de tu obra y llénala.
 3. Revisa la [tabla de pérdidas](<1 Metodo/PERDIDAS.csv>) y ajústala a tu obra.
 4. Usa las [herramientas](<3 Herramientas/LEEME.md>) que necesites.
@@ -17,8 +17,8 @@ Pensado para obras en Chile: usa términos como EETT, itemizado, partida y manda
 |---|---|
 | 0. Partida | Reunir los archivos y copiar la ficha |
 | 1. Lectura cruzada | Comparar itemizado, EETT y planos; definir capas antes de modelar |
-| 2. Decisiones y consultas | Resolver las dudas juntas y consultar al mandante |
-| 3. Modelo | Construir por etapas, siempre en una versión nueva |
+| 2. Decisiones y consultas | Numerar las decisiones, resolverlas juntas y consultar al mandante |
+| 3. Modelo | Construir desde tablas y sin clics, siempre en una versión nueva |
 | 4. Itemizado | Llenar una copia con cantidad neta, pérdida y final |
 | 5. Entrega | Copia limpia, precios y revisión de bases |
 | 6. Seguimiento | Medir el avance por partida |
@@ -44,8 +44,9 @@ Lee la ficha y dime en 3 líneas en qué quedamos y qué sigue.
 
 ## Limitaciones
 
-- El orden de trabajo es una recomendación: aún no se ha probado completo en una segunda obra.
-- La ejecución de Revit sin clics y el seguimiento de obra no se han probado en Revit.
+- El método se ha usado en dos proyectos. Construir en Revit sin clics funcionó en el segundo, en un solo equipo y con Revit 2027.
+- Faltan por probar la entrega de la oferta y el seguimiento de obra. La lista completa está en la sección 10 del método.
+- El constructor completo no está incluido: aquí están la forma de trabajo y las herramientas de apoyo.
 - Los porcentajes de pérdida y los pesos de perfiles son referencias. Confírmalos con las EETT, el proveedor y tu experiencia.
 - En este método la pérdida va en la cantidad. Muchas bases piden cantidades netas: lee la sección 9 antes de presentar una oferta.
 - Revisa siempre los resultados. La responsabilidad técnica es de quien firma.

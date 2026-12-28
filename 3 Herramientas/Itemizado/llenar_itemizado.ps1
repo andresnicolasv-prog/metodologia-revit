@@ -18,7 +18,7 @@ $Archivo=(Resolve-Path -LiteralPath $Archivo).ProviderPath
 $ci=[cultureinfo]::InvariantCulture
 $tabla=@{}
 Import-Csv -LiteralPath $Perdidas -Delimiter ';' -Encoding UTF8 | ForEach-Object { $tabla[$_.clave]=[double]::Parse($_.porcentaje,$ci)/100 }
-$estados='Lista','Confirmar','Incompleta','Global','Falta'
+$estados='Lista','Confirmar','Incompleta','Global','Falta','Repetida'
 function Get-Foto($libro){
  $m=@{}
  foreach($h in $libro.Worksheets){ $u=$h.UsedRange; $v=$u.Formula; if($v -isnot [array]){ continue }
