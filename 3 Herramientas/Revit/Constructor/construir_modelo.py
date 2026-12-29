@@ -130,9 +130,17 @@ try:
     BASE = d.t[u'niveles'][0][u'nivel']
     MAT, TIPOS = {}, {}
 
+    # Color segun una palabra del nombre: vale la primera que aparece. Sin amarillo ni naranjo, que son de "3D certeza".
+    COLORES = ((u'cubierta', (120, 145, 165)), (u'pobre', (150, 145, 135)), (u'hormigon', (190, 190, 185)),
+               (u'yeso', (240, 238, 230)), (u'plancha', (205, 215, 205)), (u'tablero', (170, 135, 100)),
+               (u'estructura', (150, 115, 85)))
+
     def material(n):
         if n not in MAT:
-            MAT[n] = DB.Material.Create(doc, P + n)
+            m = doc.GetElement(DB.Material.Create(doc, P + n))
+            c = [c for k, c in COLORES if k in n.lower()] or [(200, 200, 200)]
+            m.Color = DB.Color(*c[0])       # sin esto Revit lo deja negro
+            MAT[n] = m.Id
         return MAT[n]
 
     FUN = {u'E': DB.MaterialFunctionAssignment.Structure, u'S2': DB.MaterialFunctionAssignment.Substrate,

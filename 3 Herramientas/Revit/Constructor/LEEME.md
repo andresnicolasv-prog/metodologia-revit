@@ -4,7 +4,7 @@ Construye un modelo de Revit sin clics, a partir de tablas, y calcula las cantid
 
 **El edificio incluido es inventado:** un rectángulo de 10 x 6 m. No corresponde a ninguna obra ni es un cálculo estructural.
 
-> **Estado:** nació de un constructor que sí funcionó en Revit 2027. Esta versión se reescribió para no llevar datos de obras. El edificio de ejemplo se construyó bien en Revit, en una prueba y en un solo equipo. Con otros edificios, revisar siempre el resultado.
+> **Estado:** nació de un constructor que sí funcionó en Revit 2027. Esta versión se reescribió para no llevar datos de obras. **Se probó en Revit 2027 real el 28-12-2026** con el edificio incluido: terminó en `FIN CORRECTO` y sin diferencias con el ensayo.
 
 ## Qué necesita
 - Windows con PowerShell 5.1, Revit 2027 y pyRevit en `%APPDATA%\pyRevit-Master`.
